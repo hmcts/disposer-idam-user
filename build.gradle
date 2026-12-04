@@ -261,7 +261,6 @@ dependencies {
   implementation "com.github.hmcts.java-logging:logging:8.0.0"
   implementation "com.github.hmcts:idam-java-client:4.0.0"
   implementation "com.github.hmcts:service-auth-provider-java-client:6.1.2"
-  implementation "io.rest-assured:rest-assured:7.0.0"
   implementation "org.projectlombok:lombok:${versions.lombok}"
   implementation "org.springframework.boot:spring-boot-http-converter"
   implementation "org.springframework.boot:spring-boot-starter"
@@ -278,6 +277,9 @@ dependencies {
   testImplementation "com.google.code.gson:gson:2.15.0"
   testImplementation "org.springframework.boot:spring-boot-starter-test"
   testImplementation "org.wiremock:wiremock-standalone:3.13.2"
+  testImplementation platform("io.rest-assured:rest-assured-bom:7.0.0")
+  testImplementation "io.rest-assured:rest-assured"
+  testImplementation "io.rest-assured:json-path-gpath"
 
   testAnnotationProcessor "org.projectlombok:lombok:${versions.lombok}"
 
