@@ -277,7 +277,7 @@ dependencies {
   testImplementation "com.google.code.gson:gson:2.15.0"
   testImplementation "org.springframework.boot:spring-boot-starter-test"
   testImplementation "org.wiremock:wiremock-standalone:3.13.2"
-  testImplementation platform("io.rest-assured:rest-assured-bom:7.0.0")
+  testImplementation platform("io.rest-assured:rest-assured-bom:7.0.1")
   testImplementation "io.rest-assured:rest-assured"
   testImplementation "io.rest-assured:json-path-gpath"
 
